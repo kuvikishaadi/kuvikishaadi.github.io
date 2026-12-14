@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600">
+  <!-- Bride and groom seen from behind, tied by the gathbandhan. Original artwork for KuviKiShaadi. -->
+  <defs>
+    <pattern id="buta" width="22" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="6" r="1.6" fill="#e6c27a" />
+      <circle cx="16" cy="19" r="1.6" fill="#e6c27a" />
+      <circle cx="16" cy="19" r="3.4" fill="none" stroke="#e6c27a" stroke-width="0.6" opacity="0.6" />
+    </pattern>
+    <pattern id="sitara" width="14" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="4" r="0.9" fill="#f3d58c" />
+      <circle cx="10" cy="12" r="0.9" fill="#f3d58c" />
+    </pattern>
+  </defs>
+
+  <ellipse cx="200" cy="586" rx="170" ry="9" fill="#3a1a12" opacity="0.08" />
+
+  <!-- ===== Groom ===== -->
+  <!-- legs -->
+  <path d="M236,410 L260,410 L257,570 L243,570 Z" fill="#f8f1e4" />
+  <path d="M276,410 L300,410 L294,570 L280,570 Z" fill="#f3ead9" />
+  <path d="M244,540 q7,3 13,0 M244,550 q7,3 13,0 M244,560 q7,3 13,0 M281,540 q7,3 13,0 M281,550 q7,3 13,0 M281,560 q7,3 13,0" fill="none" stroke="#e3d6bb" stroke-width="1.2" />
+  <path d="M238,568 L260,568 C263,578 258,587 247,587 C238,587 233,580 238,568 Z" fill="#d7ae5e" />
+  <path d="M278,568 L300,568 C304,579 300,587 289,587 C280,587 275,580 278,568 Z" fill="#cda354" />
+  <!-- hands -->
+  <ellipse cx="209" cy="342" rx="7.5" ry="13" fill="#d29a77" />
+  <ellipse cx="327" cy="342" rx="7.5" ry="13" fill="#c48d6c" />
+  <!-- sherwani -->
+  <path d="M216,132 C224,118 242,113 256,113 L280,113 C294,113 312,118 320,132 C326,152 326,172 324,192 C320,226 316,252 314,272 C320,322 326,372 332,414 L204,414 C210,372 216,322 222,272 C220,252 216,226 212,192 C210,172 210,152 216,132 Z" fill="#f3e6c9" />
+  <path d="M268,113 L280,113 C294,113 312,118 320,132 C326,152 326,172 324,192 C320,226 316,252 314,272 C320,322 326,372 332,414 L268,414 Z" fill="#e9d7b0" opacity="0.55" />
+  <path d="M204,414 L332,414 L331,404 L205,404 Z" fill="#d7ae5e" />
+  <path d="M268,338 L268,404" stroke="#d6c193" stroke-width="1.4" />
+  <!-- sleeves -->
+  <path d="M216,132 C206,144 202,176 201,214 C200,254 200,294 202,330 L218,330 C218,294 220,254 222,214 C223,186 223,158 223,142 Z" fill="#eedfbf" />
+  <path d="M320,132 C330,144 334,176 335,214 C336,254 336,294 334,330 L318,330 C318,294 316,254 314,214 C313,186 313,158 313,142 Z" fill="#e3cfa6" />
+  <path d="M201,322 L219,322 L218,331 L202,331 Z M317,322 L335,322 L334,331 L318,331 Z" fill="#d7ae5e" />
+  <!-- stole over the left shoulder, down the back -->
+  <path d="M220,123 C227,117 239,117 246,121 C250,200 252,290 250,384 L228,388 C228,292 224,200 220,123 Z" fill="#b5485a" />
+  <path d="M228,388 L250,384 L250,378 L228,382 Z" fill="#dcb466" />
+  <path d="M232,126 L234,378" stroke="#dcb466" stroke-width="0.8" stroke-dasharray="2 4" opacity="0.8" />
+  <!-- neck, head (short hair) and collar -->
+  <rect x="257" y="94" width="23" height="22" rx="6" fill="#cf9876" />
+  <ellipse cx="246" cy="81" rx="4.2" ry="7.5" fill="#cf9876" />
+  <ellipse cx="291" cy="81" rx="4.2" ry="7.5" fill="#c48d6c" />
+  <path d="M246.5,78 C245.5,58 255,46 268.5,46 C282,46 291.5,58 290.5,78 C290,91 285,99 279,103 C274,105.5 263,105.5 258,103 C252,99 247,91 246.5,78 Z" fill="#4a352a" />
+  <path d="M258,103 C263,107 274,107 279,103" fill="none" stroke="#5e4636" stroke-width="1.2" />
+  <path d="M255,58 C262,53 275,53 282,58 M252,69 C261,64 276,64 285,69 M253,81 C262,77 275,77 284,81" fill="none" stroke="#5e4636" stroke-width="1.3" stroke-linecap="round" opacity="0.8" />
+  <path d="M249,110 L287,110 L288,122 C276,125 260,125 248,122 Z" fill="#e9d6ac" stroke="#d7ae5e" stroke-width="1.2" />
+
+  <!-- ===== Bride ===== -->
+  <!-- arms -->
+  <path d="M106,138 C98,150 96,180 96,210 C96,232 98,250 100,262 L112,262 C110,240 110,220 110,200 C110,170 112,150 112,140 Z" fill="#d9a07f" />
+  <path d="M170,138 C178,150 180,180 180,210 C180,232 178,250 176,262 L164,262 C166,240 166,220 166,200 C166,170 164,150 164,140 Z" fill="#cc9574" />
+  <ellipse cx="106" cy="270" rx="6.5" ry="11" fill="#d9a07f" />
+  <ellipse cx="170" cy="270" rx="6.5" ry="11" fill="#cc9574" />
+  <!-- chooda bangles -->
+  <g fill="#c64a5c"><rect x="96" y="226" width="15" height="4" rx="2" /><rect x="96" y="232" width="15" height="4" rx="2" /><rect x="97" y="244" width="14" height="4" rx="2" /><rect x="165" y="226" width="15" height="4" rx="2" /><rect x="165" y="232" width="15" height="4" rx="2" /><rect x="165" y="244" width="14" height="4" rx="2" /></g>
+  <g fill="#f2e6cf"><rect x="96" y="238" width="15" height="4" rx="2" /><rect x="165" y="238" width="15" height="4" rx="2" /></g>
+  <g fill="#dcb466"><rect x="97" y="250" width="14" height="3" rx="1.5" /><rect x="165" y="250" width="14" height="3" rx="1.5" /></g>
+  <!-- midriff and choli -->
+  <rect x="110" y="196" width="56" height="20" fill="#d39a78" />
+  <path d="M106,142 C110,128 124,123 138,123 C152,123 166,128 170,142 L171,200 L105,200 Z" fill="#c64a5c" />
+  <path d="M106,142 C102,150 100,166 100,184 L111,186 C111,168 112,154 113,144 Z M170,142 C174,150 176,166 176,184 L165,186 C165,168 164,154 163,144 Z" fill="#b13a4d" />
+  <path d="M117,135 C119,165 157,165 159,135 C150,130 126,130 117,135 Z" fill="#d9a07f" />
+  <path d="M105,198 L171,198 L171,202 L105,202 Z" fill="#dcb466" />
+  <path d="M117,135 C119,165 157,165 159,135" fill="none" stroke="#dcb466" stroke-width="1.6" />
+  <!-- dori (tie strings) with tassels -->
+  <path d="M126,152 C132,158 144,158 150,152 M138,157 C136,172 133,186 131,204 M138,157 C140,172 143,186 145,204" fill="none" stroke="#dcb466" stroke-width="1.2" />
+  <circle cx="131" cy="207" r="2.6" fill="#dcb466" /><circle cx="145" cy="207" r="2.6" fill="#dcb466" />
+  <!-- lehenga -->
+  <path d="M112,212 C104,300 76,420 46,560 C60,575 90,585 138,585 C186,585 216,575 230,560 C200,420 172,300 164,212 Z" fill="#c64a5c" />
+  <path d="M138,212 L164,212 C172,300 200,420 230,560 C216,575 186,585 138,585 Z" fill="#b13a4d" opacity="0.5" />
+  <path d="M112,212 C104,300 76,420 46,560 C60,575 90,585 138,585 C186,585 216,575 230,560 C200,420 172,300 164,212 Z" fill="url(#buta)" />
+  <path d="M124,214 C116,320 96,430 80,540 M138,214 L138,546 M152,214 C160,320 180,430 196,540" fill="none" stroke="#dcb466" stroke-width="1" opacity="0.55" />
+  <path d="M64,468 C92,480 184,480 212,468 L214,476 C186,489 90,489 62,476 Z" fill="#dcb466" />
+  <path d="M46,560 C60,575 90,585 138,585 C186,585 216,575 230,560 L223,518 C198,532 78,532 53,518 Z" fill="#d7ae5e" />
+  <path d="M55,528 C80,541 196,541 221,528" fill="none" stroke="#c64a5c" stroke-width="1.6" stroke-dasharray="1 7" stroke-linecap="round" />
+  <path d="M50,548 C74,562 202,562 226,548" fill="none" stroke="#b13a4d" stroke-width="2.4" stroke-dasharray="6 5" />
+  <path d="M110,208 L166,208 L166,216 L110,216 Z" fill="#dcb466" />
+  <!-- head, bun and gajra -->
+  <rect x="130" y="112" width="16" height="14" fill="#d39a78" />
+  <ellipse cx="138" cy="96" rx="22" ry="25" fill="#4a352a" />
+  <circle cx="138" cy="117" r="14" fill="#3f2c22" />
+  <g fill="#fffaf0" stroke="#e6d9c2" stroke-width="0.6">
+    <circle cx="138" cy="101" r="2.6" /><circle cx="148" cy="104" r="2.6" /><circle cx="153" cy="112" r="2.6" /><circle cx="154" cy="121" r="2.6" /><circle cx="149" cy="129" r="2.6" /><circle cx="140" cy="133" r="2.6" /><circle cx="130" cy="131" r="2.6" /><circle cx="123" cy="124" r="2.6" /><circle cx="122" cy="114" r="2.6" /><circle cx="127" cy="105" r="2.6" />
+  </g>
+  <!-- sheer veil over the head, falling down the back -->
+  <path id="veil" d="M138,70 C123,70 115,82 116,98 C105,120 95,146 88,186 C80,236 74,296 70,350 C80,356 92,361 104,360 C116,366 128,362 138,366 C150,362 162,366 174,360 C186,362 198,356 206,350 C202,296 196,236 188,186 C181,146 171,120 160,98 C161,82 153,70 138,70 Z" fill="#e17a8a" opacity="0.26" />
+  <path d="M138,70 C123,70 115,82 116,98 C105,120 95,146 88,186 C80,236 74,296 70,350 C80,356 92,361 104,360 C116,366 128,362 138,366 C150,362 162,366 174,360 C186,362 198,356 206,350 C202,296 196,236 188,186 C181,146 171,120 160,98 C161,82 153,70 138,70 Z" fill="url(#sitara)" opacity="0.8" />
+  <path d="M138,70 C123,70 115,82 116,98 C105,120 95,146 88,186 C80,236 74,296 70,350 C80,356 92,361 104,360 C116,366 128,362 138,366 C150,362 162,366 174,360 C186,362 198,356 206,350 C202,296 196,236 188,186 C181,146 171,120 160,98 C161,82 153,70 138,70 Z" fill="none" stroke="#e6c27a" stroke-width="1.8" />
+  <path d="M74,343 C100,354 176,354 202,343" fill="none" stroke="#f0cf7f" stroke-width="1.6" stroke-dasharray="2 4" />
+
+  <!-- ===== Gathbandhan: his stole tied to her veil ===== -->
+  <path d="M229,290 C216,302 206,314 197,326 L203,333 C212,321 222,309 234,299 Z" fill="#b5485a" />
+  <path d="M206,352 C204,341 201,334 197,329 L191,335 C195,339 197,345 198,354 Z" fill="#e17a8a" opacity="0.6" />
+  <path d="M193,333 C189,360 188,382 190,404 L196,404 C195,382 196,360 199,335 Z" fill="#b5485a" />
+  <path d="M199,335 C203,360 205,380 207,400 L213,398 C210,378 207,358 203,333 Z" fill="#e17a8a" opacity="0.8" />
+  <circle cx="197" cy="331" r="6.5" fill="#a23d4e" stroke="#dcb466" stroke-width="1.6" />
+  <circle cx="190" cy="406" r="2.6" fill="#dcb466" /><circle cx="210" cy="401" r="2.6" fill="#dcb466" />
+</svg>
