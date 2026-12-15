@@ -4,20 +4,20 @@
   <meta charset="utf-8" />
   <meta name="robots" content="noindex" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#0B3D45" />
+  <meta name="theme-color" content="#C3CDB8" />
   <title>Kushagra Weds Chhavi · 26.01.2027</title>
-  <meta name="description" content="Kushagra &amp; Chhavi — 23–27 January 2027, Patna. You are cordially invited to our wedding celebrations. #KuviKiShaadi" />
+  <meta name="description" content="Kushagra &amp; Chhavi — 23–26 January 2027, Patna. You are cordially invited to our wedding celebrations. #KuviKiShaadi" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Kushagra Weds Chhavi" />
   <meta property="og:title" content="Kushagra &amp; Chhavi — Wedding Invitation · 26 January 2027" />
-  <meta property="og:description" content="Tilakotsav 23 Jan · Mandapam &amp; Sangeet 25 Jan · Shubh Vivah 26 Jan · Vidai 27 Jan · Patna, Bihar. #KuviKiShaadi" />
+  <meta property="og:description" content="Tilakotsav 23 Jan · Mandapam &amp; Sangeet 25 Jan · Shubh Vivah 26 Jan · Patna, Bihar. #KuviKiShaadi" />
   <meta property="og:image" content="https://kuvikishaadi.github.io/og-image.jpg" />
   <meta property="og:url" content="https://kuvikishaadi.github.io/" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_IN" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/svg+xml" href="logo.svg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,21 +25,22 @@
   <link rel="stylesheet" href="themes.css" />
   <link rel="stylesheet" href="styles.css" />
   <script>
-    // Envelope design (1-10) and colourway; overridable with ?design=3&theme=peach
+    // Envelope design (1-11) and colourway; overridable with ?design=3&theme=peach
     (function () {
-      var DEFAULT = { design: '7', theme: 'peacock' };
+      var DEFAULT = { design: '11', theme: 'peacock' };
       var THEMES = ['sage', 'marigold', 'peach', 'powder', 'lilac', 'rose', 'mint', 'haldi', 'ivory', 'coral', 'emerald', 'maroon', 'peacock', 'plum', 'sapphire'];
       var ALLOW_OVERRIDE = false; // the hosted build turns this off and ships only the default design
       var TALL = { min: 660, max: 960, step: 20 }; // full-screen phone pockets, generated for the default only
       var q = new URLSearchParams(ALLOW_OVERRIDE ? location.search : '');
       var d = q.get('design'), t = q.get('theme');
       window.SITE_STYLE = {
-        design: /^([1-9]|10)$/.test(d) ? d : DEFAULT.design,
+        design: /^([1-9]|1[01])$/.test(d) ? d : DEFAULT.design,
         theme: THEMES.indexOf(t) >= 0 ? t : DEFAULT.theme
       };
       var st = window.SITE_STYLE;
       st.tall = st.design === DEFAULT.design && st.theme === DEFAULT.theme ? TALL : null;
       document.documentElement.dataset.theme = window.SITE_STYLE.theme;
+      document.documentElement.dataset.design = window.SITE_STYLE.design;
     })();
   </script>
   <script type="application/ld+json">
@@ -48,19 +49,19 @@
     "@type": "Event",
     "name": "Wedding of Kushagra Saxena & Chhavi",
     "startDate": "2027-01-23",
-    "endDate": "2027-01-27T05:30:00+05:30",
+    "endDate": "2027-01-27T06:00:00+05:30",
     "eventStatus": "https://schema.org/EventScheduled",
-    "description": "Tilakotsav on 23 January 2027; Mandapam at 10 AM and Sangeet at 5 PM on 25 January; on 26 January Barat Nikasi at 4:30 PM, Dwar Pujan at 7:30 PM, dinner at 8 PM and the Shubh Vivah at night; Vidai at 5:30 AM on 27 January 2027. Patna, Bihar.",
+    "description": "Tilakotsav on 23 January 2027; Mandapam at 10 AM and Sangeet at 5 PM on 25 January; on 26 January Barat Nikasi at 4:30 PM, Dwar Pujan at 7:30 PM, dinner at 8 PM and the Shubh Vivah at night. Patna, Bihar.",
     "location": [
-      { "@type": "Place", "name": "Gajendralaya", "address": { "@type": "PostalAddress", "addressLocality": "Patna", "addressCountry": "IN" } },
-      { "@type": "Place", "name": "Anupama Utsav Hall", "address": { "@type": "PostalAddress", "addressLocality": "Patna City, Patna", "addressCountry": "IN" } },
-      { "@type": "Place", "name": "Clarks Inn", "address": { "@type": "PostalAddress", "addressLocality": "Patna", "addressCountry": "IN" } }
+      { "@type": "Place", "name": "Gajendralaya", "hasMap": "https://maps.app.goo.gl/R1yi1R2E9WDKwmcj6", "address": { "@type": "PostalAddress", "addressLocality": "Patna", "addressCountry": "IN" } },
+      { "@type": "Place", "name": "Anupama Utsav Hall", "hasMap": "https://maps.app.goo.gl/GTgGxipwpZTqFvcy6", "address": { "@type": "PostalAddress", "addressLocality": "Patna City, Patna", "addressCountry": "IN" } },
+      { "@type": "Place", "name": "Clarks Inn", "hasMap": "https://maps.app.goo.gl/6eZ6CkMBd6UuUyYMA", "address": { "@type": "PostalAddress", "addressLocality": "Patna", "addressCountry": "IN" } }
     ]
   }
   </script>
 </head>
 <body>
-  <!-- Reusable monogram crest (same artwork as logo.svg) -->
+  <!-- Flower-ring crest, used as the faint spinning mandala behind the hero -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <path id="petal" d="M-17,-42 C-19,-57 -9,-67 0,-75 C9,-67 19,-57 17,-42" />
@@ -126,10 +127,10 @@
       <div class="env" id="env" role="button" tabindex="0" aria-label="Tap to open the invitation">
         <div class="env__back"></div>
         <div class="env__card">
-          <svg class="env__crest" aria-hidden="true"><use href="#crest" /></svg>
+          <img class="env__crest" src="kc-logo.webp" width="358" height="440" alt="" aria-hidden="true" />
           <p class="env__names">Kushagra <span>&amp;</span> Chhavi</p>
           <p class="env__tag">#KuviKiShaadi</p>
-          <p class="env__date">23 – 27 January 2027 · Patna</p>
+          <p class="env__date">23 – 26 January 2027 · Patna</p>
         </div>
         <img class="env__front" id="envPocket" alt="" draggable="false" />
         <div class="env__label" aria-hidden="true">
@@ -168,8 +169,10 @@
     (function () {
       var s = window.SITE_STYLE, base = 'd' + s.design + '-' + s.theme;
       var intro = document.getElementById('intro'), env = document.getElementById('env'), pocket = document.getElementById('envPocket');
-      document.getElementById('envFlap').src = base + '-flap.svg';
-      document.getElementById('envBack').src = 'back-' + s.theme + '.svg';
+      // Design 11 is a painted envelope: pocket, flap and plain flap back (see gen_envelope_photo.py).
+      var d11 = s.design === '11', AR = 0.5507;
+      document.getElementById('envFlap').src = d11 ? 'env11-flap.webp' : base + '-flap.svg';
+      document.getElementById('envBack').src = d11 ? 'env11-flap-back.webp' : 'back-' + s.theme + '.svg';
       intro.hidden = false;
       document.body.classList.add('intro-active');
       // The site always starts at the top after the envelope, so don't restore an old scroll position.
@@ -179,16 +182,22 @@
       function layout() {
         if (!intro.isConnected) return;
         var box = intro.getBoundingClientRect(), w = box.width, h = box.height, t = s.tall;
-        var need = 400 * h / w, full = !!t && w <= 640 && need >= 640;
-        var src = base + '-pocket.svg', sy = 1;
-        if (full && need > 640) {
+        var need = 400 * h / w, full = (!!t || d11) && w <= 640 && need >= 640;
+        var src = d11 ? 'env11-pocket.webp' : base + '-pocket.svg', sy = 1;
+        if (full && !d11 && need > 640) {
           var hv = Math.min(t.max, 640 + Math.ceil((need - 640) / t.step) * t.step);
           src = base + '-pocket-h' + hv + '.svg';
           sy = need / hv;
         }
         intro.classList.toggle('intro--full', full);
-        ['--w', '--envh', '--sy'].forEach(function (k) { env.style.removeProperty(k); });
-        if (full) {
+        ['--w', '--envh', '--sy', '--fit'].forEach(function (k) { env.style.removeProperty(k); });
+        if (full && d11) {
+          // Full height of the screen; the painting keeps its shape, so very tall screens trim its sides a little.
+          var ew = h * AR;
+          env.style.setProperty('--w', ew + 'px');
+          env.style.setProperty('--envh', h + 'px');
+          env.style.setProperty('--fit', Math.min(1, w * 0.94 / (ew * 0.86)).toFixed(4));
+        } else if (full) {
           env.style.setProperty('--w', w + 'px');
           env.style.setProperty('--envh', h + 'px');
           env.style.setProperty('--sy', sy.toFixed(4));
@@ -201,7 +210,7 @@
   </script>
 
   <header class="topbar" id="topbar">
-    <a href="#home" class="topbar__logo" aria-label="Back to top"><svg><use href="#crest" /></svg></a>
+    <a href="#home" class="topbar__logo" aria-label="Back to top"><img src="kc-logo.webp" width="358" height="440" alt="" /></a>
     <nav class="topbar__nav" aria-label="Sections">
       <a href="#celebrations">Events</a>
       <a href="#venue">Venue</a>
@@ -226,7 +235,7 @@
           <div class="hero__arch-sides"></div>
         </div>
         <p class="hero__shloka fade" style="--d:0.1s">॥ श्री गणेशाय नमः ॥</p>
-        <svg class="hero__crest fade" style="--d:0.3s" aria-hidden="true"><use href="#crest" /></svg>
+        <img class="hero__crest fade" style="--d:0.3s" src="kc-logo.webp" width="358" height="440" alt="Kushagra and Chhavi monogram" />
         <p class="hero__hosts fade" style="--d:0.5s"><span class="nw">Mrs. Nutan Saxena &amp;</span> <span class="nw">Mr. Rajiv Saxena</span></p>
         <p class="hero__invite fade" style="--d:0.7s">request the honour of your presence<br />for the auspicious wedding ceremony of</p>
 
@@ -315,7 +324,7 @@
             <h3>Tilakotsav</h3>
             <p class="event-note">The tilak ceremony that begins the celebrations</p>
             <div class="event-when"><span>Saturday · 23 January 2027</span></div>
-            <p class="event-venue"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Gajendralaya</b>, our home, Patna</span></p>
+            <a class="event-venue" href="https://maps.app.goo.gl/R1yi1R2E9WDKwmcj6" target="_blank" rel="noopener" aria-label="Gajendralaya, our home, Patna – open in Google Maps"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Gajendralaya</b>, our home, Patna <i class="event-map" aria-hidden="true">Map&nbsp;↗</i></span></a>
           </div>
         </div>
         <div class="event-card reveal">
@@ -325,8 +334,8 @@
             <p class="event-note">Raising the sacred mandap, then an evening of music and dance</p>
             <div class="event-when"><span>Monday · 25 January 2027</span></div>
             <ol class="event-timeline">
-              <li><span class="event-time">10:00 AM</span><span>Mandapam</span><span class="event-venue"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Gajendralaya</b>, our home, Patna</span></span></li>
-              <li><span class="event-time">5:00 PM</span><span>Sangeet</span><span class="event-venue"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Anupama Utsav&nbsp;Hall</b>, Patna&nbsp;City</span></span></li>
+              <li><span class="event-time">10:00 AM</span><span>Mandapam</span><a class="event-venue" href="https://maps.app.goo.gl/R1yi1R2E9WDKwmcj6" target="_blank" rel="noopener" aria-label="Gajendralaya, our home, Patna – open in Google Maps"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Gajendralaya</b>, our home, Patna <i class="event-map" aria-hidden="true">Map&nbsp;↗</i></span></a></li>
+              <li><span class="event-time">5:00 PM</span><span>Sangeet</span><a class="event-venue" href="https://maps.app.goo.gl/GTgGxipwpZTqFvcy6" target="_blank" rel="noopener" aria-label="Anupama Utsav Hall, Patna City – open in Google Maps"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Anupama Utsav&nbsp;Hall</b>, Patna&nbsp;City <i class="event-map" aria-hidden="true">Map&nbsp;↗</i></span></a></li>
             </ol>
           </div>
         </div>
@@ -336,20 +345,11 @@
             <h3>Shubh Vivah</h3>
             <p class="event-note">The baraat, the welcome at the door and the sacred vows</p>
             <div class="event-when"><span>Tuesday · 26 January 2027</span></div>
-            <p class="event-venue"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Clarks Inn</b>, Patna</span></p>
+            <a class="event-venue" href="https://maps.app.goo.gl/6eZ6CkMBd6UuUyYMA" target="_blank" rel="noopener" aria-label="Clarks Inn, Patna – open in Google Maps"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Clarks Inn</b>, Patna <i class="event-map" aria-hidden="true">Map&nbsp;↗</i></span></a>
             <ol class="event-timeline"><li><span class="event-time">4:30 PM</span><span>Barat Nikasi</span></li><li><span class="event-time">7:30 PM</span><span>Dwar Pujan</span></li><li><span class="event-time">8:00 PM</span><span>Dinner</span></li><li><span class="event-time">Night</span><span>Shubh Vivah</span></li></ol>
           </div>
         </div>
-        <div class="event-card reveal">
-          <div class="event-inner" style="--bg: url('art-chowk.jpg'); --bg-pos: 50% 70%">
-            <span class="event-index">04</span>
-            <h3>Vidai</h3>
-            <p class="event-note">A heartfelt farewell at dawn</p>
-            <div class="event-when"><span>Wednesday · 27 January 2027</span><span class="event-time">5:30 AM</span></div>
-            <p class="event-venue"><svg class="event-pin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span><b>Clarks Inn</b>, Patna</span></p>
-          </div>
-        </div>
-        <div class="event-card reveal">
+        <div class="event-card event-card--wide reveal">
           <div class="event-inner blessing-inner" style="--bg: url('art-henna.jpg'); --bg-pos: 50% 50%">
             <p class="blessing-text">❝ May every ritual bind two souls, and every blessing light their way. ❞</p>
           </div>
@@ -366,6 +366,8 @@
              srcset="venue-patna-ghat-sm.jpg 860w, venue-patna-ghat.jpg 1440w"
              sizes="(max-width: 1100px) 92vw, 1040px"
              alt="Sunset over the Ganga at a ghat in Patna, with a bridge across the river" loading="lazy" />
+        <!-- CC BY-SA 4.0 requires this credit wherever the photo is shown. -->
+        <figcaption class="venue-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Sunset_view_of_Ganga_Ghat.jpg" target="_blank" rel="noopener">Summit Kumar Shaurya</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (cropped)</figcaption>
       </figure>
       <p class="venue-place reveal">Patna, Bihar</p>
       <p class="venue-line reveal">On the banks of the holy Ganga</p>
@@ -406,11 +408,10 @@
   </main>
 
   <footer class="footer">
-    <svg class="footer__crest" aria-hidden="true"><use href="#crest" /></svg>
+    <span class="footer__crest" aria-hidden="true"><img src="kc-logo.webp" width="358" height="440" alt="" loading="lazy" /></span>
     <p class="footer__names">Kushagra <span>&amp;</span> Chhavi</p>
     <p class="footer__tag">#KuviKiShaadi</p>
     <p class="footer__date">26 · 01 · 2027 &nbsp;·&nbsp; With love, always</p>
-    <p class="footer__credit">Paintings by Sita Ram (1814–15), a Patna artist (c. 1800) and Haji Madni (c. 1740), public domain · Ganga photo (cropped): <a href="https://commons.wikimedia.org/wiki/File:Sunset_view_of_Ganga_Ghat.jpg" target="_blank" rel="noopener">“Sunset view of Ganga Ghat”</a> by Summit Kumar Shaurya, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
     <div class="footer__calls" id="callBlock" hidden>
       <p class="footer__calltitle">Call the family</p>
       <div class="footer__callgrid" id="callList"></div>
@@ -424,7 +425,7 @@
   <audio id="music" loop preload="auto"></audio>
 
   <noscript>
-    <p style="text-align:center;padding:1rem">Tilakotsav on Saturday 23 January 2027. Mandapam 10 AM and Sangeet 5 PM on Monday 25 January. Tuesday 26 January: Barat Nikasi 4:30 PM, Dwar Pujan 7:30 PM, dinner 8 PM, Shubh Vivah at night. Vidai 5:30 AM on Wednesday 27 January 2027. Patna, Bihar.</p>
+    <p style="text-align:center;padding:1rem">Tilakotsav on Saturday 23 January 2027. Mandapam 10 AM and Sangeet 5 PM on Monday 25 January. Tuesday 26 January: Barat Nikasi 4:30 PM, Dwar Pujan 7:30 PM, dinner 8 PM, Shubh Vivah at night. Patna, Bihar.</p>
   </noscript>
   <script src="script.js"></script>
 </body>

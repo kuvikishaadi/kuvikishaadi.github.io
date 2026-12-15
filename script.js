@@ -1,12 +1,10 @@
 // Edit these values to update the site.
 const CONFIG = {
   countdownTo: '2027-01-26T16:30:00+05:30', // Barat Nikasi
-  // Add phone numbers (e.g. '+919876543210') to show "Call" buttons in the footer.
+  // "Call the family" buttons in the footer; contacts without a phone are hidden.
   contacts: [
-    { name: 'Mr. Rajiv Saxena', phone: '' },
-    { name: 'Mrs. Nutan Saxena', phone: '' },
-    { name: 'Mr. Ashok Aditya', phone: '' },
-    { name: 'Mrs. Neelam Singh', phone: '' },
+    { name: 'Mr. Rajiv Saxena', phone: '+91 85073 82201' },
+    { name: 'Mrs. Nutan Saxena', phone: '+91 62661 21460' },
   ],
   // "Add to Google Calendar" saves the wedding day; times are IST (YYYYMMDDTHHMMSS).
   calendar: {
@@ -14,7 +12,7 @@ const CONFIG = {
     start: '20270126T163000',
     end: '20270127T060000',
     location: 'Patna, Bihar',
-    details: 'Tilakotsav: 23 Jan · Mandapam 10 AM & Sangeet 5 PM: 25 Jan · 26 Jan: Barat Nikasi 4:30 PM, Dwar Pujan 7:30 PM, Dinner 8 PM, Shubh Vivah at night · Vidai 5:30 AM: 27 Jan. #KuviKiShaadi',
+    details: 'Tilakotsav: 23 Jan · Mandapam 10 AM & Sangeet 5 PM: 25 Jan · 26 Jan: Barat Nikasi 4:30 PM, Dwar Pujan 7:30 PM, Dinner 8 PM, Shubh Vivah at night. #KuviKiShaadi',
   },
 };
 
@@ -190,6 +188,8 @@ function initCalendar() {
   $('#gcalAll').href = gcalUrl(CONFIG.calendar);
 }
 
+const PHONE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>';
+
 function initLinks() {
   const withPhone = CONFIG.contacts.filter((c) => c.phone);
   if (!withPhone.length) return;
@@ -197,7 +197,8 @@ function initLinks() {
   withPhone.forEach(({ name, phone }) => {
     const a = document.createElement('a');
     a.href = `tel:${phone.replace(/\s/g, '')}`;
-    a.textContent = `☏ ${name} · ${phone}`;
+    a.innerHTML = PHONE_ICON;
+    a.append(`${name} · ${phone}`);
     list.appendChild(a);
   });
   $('#callBlock').hidden = false;
