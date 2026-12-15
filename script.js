@@ -204,21 +204,45 @@ function initLinks() {
   $('#callBlock').hidden = false;
 }
 
-/* Music button shows only if assets/music.mp3 exists */
+/* Background song: tries to start as soon as the page opens. Browsers block sound until the visitor's
+   first tap, click or key press, so if blocked it starts on that first interaction instead. It loops, and the
+   corner disc pauses or resumes it. The build drops the audio src when there's no music file. */
 function initMusic() {
   const audio = $('#music');
   const btn = $('#musicBtn');
-  const setPlaying = (on) => {
+  if (!audio.getAttribute('src')) return () => {};
+  const sync = () => {
+    const on = !audio.paused;
     btn.classList.toggle('playing', on);
     btn.setAttribute('aria-label', on ? 'Pause wedding music' : 'Play wedding music');
   };
-  const play = () => audio.play().then(() => setPlaying(true)).catch(() => {});
-  audio.addEventListener('canplay', () => { btn.hidden = false; }, { once: true });
+  audio.addEventListener('play', sync);
+  audio.addEventListener('pause', sync);
+  audio.addEventListener('error', () => { btn.hidden = true; });
+
+  // Phones allow sound only on touchend/pointerup, so keep listening until play() actually succeeds.
+  const FIRST = ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'];
+  let waiting = true;
+  const stopWaiting = () => {
+    waiting = false;
+    FIRST.forEach((e) => document.removeEventListener(e, onFirst, true));
+  };
+  const start = () => audio.play().then(stopWaiting).catch(sync);
+  function onFirst(e) {
+    if (!waiting) return;
+    if (btn.contains(e.target)) { stopWaiting(); return; } // the disc handles its own click
+    if (audio.paused) start();
+  }
+  FIRST.forEach((e) => document.addEventListener(e, onFirst, true));
+
   btn.addEventListener('click', () => {
-    if (audio.paused) play();
-    else { audio.pause(); setPlaying(false); }
+    stopWaiting();
+    if (audio.paused) audio.play().catch(sync);
+    else audio.pause();
   });
-  return play;
+  btn.hidden = false;
+  start();
+  return () => { if (waiting || !audio.paused) start(); };
 }
 
 /* Fine-line birds and golden petals released when the envelope opens */

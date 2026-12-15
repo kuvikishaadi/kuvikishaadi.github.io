@@ -104,8 +104,15 @@ section { position: relative; padding: 96px 24px; text-align: center; }
 }
 /* Illustrated bride and groom beside the arch; their feet stay on the first screen. */
 .hero__couple { position: absolute; bottom: max(0px, calc(100% - 100svh)); right: max(3%, calc(50% - 660px)); height: min(62%, 580px); width: auto; pointer-events: none; }
+/* Phones: bottom-left, leaving the bottom-right corner to the music disc. */
 @media (max-width: 640px) {
-  .hero__couple { right: -3%; bottom: 30px; height: 25%; }
+  .hero__couple { left: -4%; right: auto; bottom: 30px; height: 24%; }
+}
+@media (max-width: 380px) {
+  .hero__couple { height: 21%; }
+}
+@media (max-width: 359px) {
+  .hero__couple { left: -3%; height: 17%; }
 }
 .hero__mandala {
   position: absolute; width: min(900px, 140vw); height: min(900px, 140vw);
@@ -342,19 +349,27 @@ a.event-venue:focus-visible { outline: 1px dashed var(--gold-light); outline-off
 .footer__callgrid a svg { flex: none; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
 .footer__callgrid a:hover, .footer__callgrid a:focus-visible { background: var(--gold-light); color: var(--band-dark); transform: translateY(-2px); }
 
-/* Music */
+/* Music: floating disc like the reference; its dashed ring turns while the song plays. */
 .music {
-  position: fixed; right: 22px; bottom: 22px; z-index: 30;
-  width: 58px; height: 58px; border-radius: 50%;
-  background: var(--ivory); border: 1px solid var(--gold); color: var(--maroon);
-  box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold) 15%, transparent); cursor: pointer;
-  display: grid; place-items: center;
+  position: fixed; right: 18px; bottom: 18px; z-index: 30;
+  width: 54px; height: 54px; padding: 0; border-radius: 50%;
+  display: grid; place-items: center; cursor: pointer;
+  background: color-mix(in srgb, var(--ivory) 85%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  border: 1px solid var(--gold); color: var(--maroon);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease;
 }
-.music svg { width: 22px; height: 22px; fill: currentColor; }
+.music::before {
+  content: ''; position: absolute; inset: -6px; border-radius: 50%;
+  border: 1px dashed color-mix(in srgb, var(--gold) 75%, transparent);
+  animation: spinRing 9s linear infinite paused;
+}
+.music.playing::before { animation-play-state: running; }
+.music:hover { background: var(--ivory); transform: scale(1.08); }
+.music:focus-visible { outline: 1px dashed var(--gold); outline-offset: 10px; }
+.music svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .music .music__pause, .music.playing .music__play { display: none; }
 .music.playing .music__pause { display: block; }
-.music.playing { animation: pulse 2s ease-in-out infinite; }
-@keyframes pulse { 50% { box-shadow: 0 0 0 12px color-mix(in srgb, var(--gold) 8%, transparent); } }
+@keyframes spinRing { to { transform: rotate(1turn); } }
 
 
 /* Envelope intro: modern Madhubani x Patna */

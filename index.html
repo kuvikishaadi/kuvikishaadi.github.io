@@ -11,19 +11,19 @@
   <meta property="og:site_name" content="Kushagra Weds Chhavi" />
   <meta property="og:title" content="Kushagra &amp; Chhavi — Wedding Invitation · 26 January 2027" />
   <meta property="og:description" content="Tilakotsav 23 Jan · Mandapam &amp; Sangeet 25 Jan · Shubh Vivah 26 Jan · Patna, Bihar. #KuviKiShaadi" />
-  <meta property="og:image" content="https://kuvikishaadi.github.io/og-image.jpg" />
+  <meta property="og:image" content="https://kuvikishaadi.github.io/og-image.jpg?v=c197a17dac" />
   <meta property="og:url" content="https://kuvikishaadi.github.io/" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_IN" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="favicon.png?v=dda28dd2c3" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=75489e46ae" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="themes.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="themes.css?v=5c32b8db2d" />
+  <link rel="stylesheet" href="styles.css?v=f5f7132f74" />
   <script>
     // Envelope design (1-11) and colourway; overridable with ?design=3&theme=peach
     (function () {
@@ -127,7 +127,7 @@
       <div class="env" id="env" role="button" tabindex="0" aria-label="Tap to open the invitation">
         <div class="env__back"></div>
         <div class="env__card">
-          <img class="env__crest" src="kc-logo.webp" width="358" height="440" alt="" aria-hidden="true" />
+          <img class="env__crest" src="kc-logo.webp?v=77431a9a42" width="358" height="440" alt="" aria-hidden="true" />
           <p class="env__names">Kushagra <span>&amp;</span> Chhavi</p>
           <p class="env__tag">#KuviKiShaadi</p>
           <p class="env__date">23 – 26 January 2027 · Patna</p>
@@ -171,8 +171,8 @@
       var intro = document.getElementById('intro'), env = document.getElementById('env'), pocket = document.getElementById('envPocket');
       // Design 11 is a painted envelope: pocket, flap and plain flap back (see gen_envelope_photo.py).
       var d11 = s.design === '11', AR = 0.5507;
-      document.getElementById('envFlap').src = d11 ? 'env11-flap.webp' : base + '-flap.svg';
-      document.getElementById('envBack').src = d11 ? 'env11-flap-back.webp' : 'back-' + s.theme + '.svg';
+      document.getElementById('envFlap').src = d11 ? 'env11-flap.webp?v=581b2f6f87' : base + '-flap.svg';
+      document.getElementById('envBack').src = d11 ? 'env11-flap-back.webp?v=a63967f4e0' : 'back-' + s.theme + '.svg';
       intro.hidden = false;
       document.body.classList.add('intro-active');
       // The site always starts at the top after the envelope, so don't restore an old scroll position.
@@ -183,7 +183,7 @@
         if (!intro.isConnected) return;
         var box = intro.getBoundingClientRect(), w = box.width, h = box.height, t = s.tall;
         var need = 400 * h / w, full = (!!t || d11) && w <= 640 && need >= 640;
-        var src = d11 ? 'env11-pocket.webp' : base + '-pocket.svg', sy = 1;
+        var src = d11 ? 'env11-pocket.webp?v=bf445dd454' : base + '-pocket.svg', sy = 1;
         if (full && !d11 && need > 640) {
           var hv = Math.min(t.max, 640 + Math.ceil((need - 640) / t.step) * t.step);
           src = base + '-pocket-h' + hv + '.svg';
@@ -210,7 +210,7 @@
   </script>
 
   <header class="topbar" id="topbar">
-    <a href="#home" class="topbar__logo" aria-label="Back to top"><img src="kc-logo.webp" width="358" height="440" alt="" /></a>
+    <a href="#home" class="topbar__logo" aria-label="Back to top"><img src="kc-logo.webp?v=77431a9a42" width="358" height="440" alt="" /></a>
     <nav class="topbar__nav" aria-label="Sections">
       <a href="#celebrations">Events</a>
       <a href="#venue">Venue</a>
@@ -221,8 +221,8 @@
   <main>
     <!-- HERO -->
     <section class="hero" id="home">
-      <div class="hero__art" style="--art: url('art-golghar.jpg')" aria-hidden="true"></div>
-      <img class="hero__couple fade" style="--d:1.6s" src="couple.svg" width="400" height="600" alt="" aria-hidden="true" />
+      <div class="hero__art" style="--art: url('art-golghar.jpg?v=6fa48f40a4')" aria-hidden="true"></div>
+      <img class="hero__couple fade" style="--d:1.6s" src="couple.svg?v=c5632dcbe3" width="400" height="600" alt="" aria-hidden="true" />
       <svg class="toran" id="toran" viewBox="0 0 1200 130" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
       <svg class="hero__mandala" aria-hidden="true"><use href="#crest" /></svg>
       <div class="hero__content">
@@ -235,7 +235,7 @@
           <div class="hero__arch-sides"></div>
         </div>
         <p class="hero__shloka fade" style="--d:0.1s">॥ श्री गणेशाय नमः ॥</p>
-        <img class="hero__crest fade" style="--d:0.3s" src="kc-logo.webp" width="358" height="440" alt="Kushagra and Chhavi monogram" />
+        <img class="hero__crest fade" style="--d:0.3s" src="kc-logo.webp?v=77431a9a42" width="358" height="440" alt="Kushagra and Chhavi monogram" />
         <p class="hero__hosts fade" style="--d:0.5s"><span class="nw">Mrs. Nutan Saxena &amp;</span> <span class="nw">Mr. Rajiv Saxena</span></p>
         <p class="hero__invite fade" style="--d:0.7s">request the honour of your presence<br />for the auspicious wedding ceremony of</p>
 
@@ -319,7 +319,7 @@
       <h2 class="section-title section-title--light reveal">Moments we will <em>cherish.</em></h2>
       <div class="events-bento">
         <div class="event-card reveal">
-          <div class="event-inner" style="--bg: url('art-lotus.jpg'); --bg-pos: 50% 40%">
+          <div class="event-inner" style="--bg: url('art-lotus.jpg?v=dc2877d520'); --bg-pos: 50% 40%">
             <span class="event-index">01</span>
             <h3>Tilakotsav</h3>
             <p class="event-note">The tilak ceremony that begins the celebrations</p>
@@ -328,7 +328,7 @@
           </div>
         </div>
         <div class="event-card reveal">
-          <div class="event-inner" style="--bg: url('art-nautch.jpg'); --bg-pos: 50% 25%">
+          <div class="event-inner" style="--bg: url('art-nautch.jpg?v=a5b6a0fd63'); --bg-pos: 50% 25%">
             <span class="event-index">02</span>
             <h3>Mandapam &amp; Sangeet</h3>
             <p class="event-note">Raising the sacred mandap, then an evening of music and dance</p>
@@ -340,7 +340,7 @@
           </div>
         </div>
         <div class="event-card event-card--wide reveal">
-          <div class="event-inner" style="--bg: url('art-procession.jpg'); --bg-pos: 50% 30%">
+          <div class="event-inner" style="--bg: url('art-procession.jpg?v=b066bbdebd'); --bg-pos: 50% 30%">
             <span class="event-index">03</span>
             <h3>Shubh Vivah</h3>
             <p class="event-note">The baraat, the welcome at the door and the sacred vows</p>
@@ -350,7 +350,7 @@
           </div>
         </div>
         <div class="event-card event-card--wide reveal">
-          <div class="event-inner blessing-inner" style="--bg: url('art-henna.jpg'); --bg-pos: 50% 50%">
+          <div class="event-inner blessing-inner" style="--bg: url('art-henna.jpg?v=53d172d46f'); --bg-pos: 50% 50%">
             <p class="blessing-text">❝ May every ritual bind two souls, and every blessing light their way. ❞</p>
           </div>
         </div>
@@ -362,8 +362,8 @@
       <p class="eyebrow reveal">The venue</p>
       <h2 class="section-title reveal">Where the <em>forever</em> begins.</h2>
       <figure class="venue-hero reveal">
-        <img src="venue-patna-ghat.jpg"
-             srcset="venue-patna-ghat-sm.jpg 860w, venue-patna-ghat.jpg 1440w"
+        <img src="venue-patna-ghat.jpg?v=c72b31759b"
+             srcset="venue-patna-ghat-sm.jpg?v=3b40f79222 860w, venue-patna-ghat.jpg?v=c72b31759b 1440w"
              sizes="(max-width: 1100px) 92vw, 1040px"
              alt="Sunset over the Ganga at a ghat in Patna, with a bridge across the river" loading="lazy" />
         <!-- CC BY-SA 4.0 requires this credit wherever the photo is shown. -->
@@ -408,7 +408,7 @@
   </main>
 
   <footer class="footer">
-    <span class="footer__crest" aria-hidden="true"><img src="kc-logo.webp" width="358" height="440" alt="" loading="lazy" /></span>
+    <span class="footer__crest" aria-hidden="true"><img src="kc-logo.webp?v=77431a9a42" width="358" height="440" alt="" loading="lazy" /></span>
     <p class="footer__names">Kushagra <span>&amp;</span> Chhavi</p>
     <p class="footer__tag">#KuviKiShaadi</p>
     <p class="footer__date">26 · 01 · 2027 &nbsp;·&nbsp; With love, always</p>
@@ -419,14 +419,15 @@
   </footer>
 
   <button class="music" id="musicBtn" type="button" aria-label="Play wedding music" hidden>
-    <svg viewBox="0 0 24 24" class="music__play" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-    <svg viewBox="0 0 24 24" class="music__pause" aria-hidden="true"><path d="M7 5h3v14H7zM14 5h3v14h-3z" /></svg>
+    <svg viewBox="0 0 24 24" class="music__play" aria-hidden="true"><path d="M6 3 20 12 6 21Z" /></svg>
+    <svg viewBox="0 0 24 24" class="music__pause" aria-hidden="true"><rect x="14" y="4" width="4" height="16" rx="1" /><rect x="6" y="4" width="4" height="16" rx="1" /></svg>
   </button>
-  <audio id="music" loop preload="auto"></audio>
+  <!-- Song: "Judi Jodi" from Ramayana (A. R. Rahman); starts when the envelope is tapped and loops. -->
+  <audio id="music" src="music.mp3?v=175fd1a332" loop preload="auto"></audio>
 
   <noscript>
     <p style="text-align:center;padding:1rem">Tilakotsav on Saturday 23 January 2027. Mandapam 10 AM and Sangeet 5 PM on Monday 25 January. Tuesday 26 January: Barat Nikasi 4:30 PM, Dwar Pujan 7:30 PM, dinner 8 PM, Shubh Vivah at night. Patna, Bihar.</p>
   </noscript>
-  <script src="script.js"></script>
+  <script src="script.js?v=37b5e0f172"></script>
 </body>
 </html>
